@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="form-section">
+    <h2>Build Your Resume</h2>
+
+    <div class="form-group">
+      <input type="text" id="name" placeholder="Full Name">
+      <input type="email" id="email" placeholder="Email">
+      <input type="text" id="phone" placeholder="Phone">
+      <textarea id="education" placeholder="Education (e.g. BS in CS - 2023)"></textarea>
+      <textarea id="experience" placeholder="Experience (e.g. Web Developer at ABC)"></textarea>
+      <input type="text" id="skills" placeholder="Skills (comma separated)">
+    </div>
+
+    <button id="generateBtn">Generate Resume</button>
+  </section>
+
+  <section id="resume-preview" class="hidden">
+    <div class="resume" id="resume-content">
+      <h1 id="r-name"></h1>
+      <p><strong>Email:</strong> <span id="r-email"></span></p>
+      <p><strong>Phone:</strong> <span id="r-phone"></span></p>
+
+      <h3>Education</h3>
+      <p id="r-education"></p>
+
+      <h3>Experience</h3>
+      <p id="r-experience"></p>
+
+      <h3>Skills</h3>
+      <ul id="r-skills"></ul>
+    </div>
+
+    <div class="btns">
+      <button id="downloadBtn">Download PDF</button>
+      <button id="editBtn">Edit</button>
+    </div>
+  </section>
+
+  <script src="libs/html2pdf.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
